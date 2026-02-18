@@ -1,0 +1,53 @@
+{
+  "resources":{
+  "includes":[{
+    "pattern":"\\QMETA-INF/micronaut/\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/ch.qos.logback.classic.spi.Configurator\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/io.micronaut.context.ApplicationContextConfigurer\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/io.micronaut.context.env.PropertyExpressionResolver\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/io.micronaut.context.env.PropertySourceLoader\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/io.micronaut.core.beans.BeanIntrospectionReference\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/io.micronaut.core.convert.TypeConverterRegistrar\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/io.micronaut.core.optim.StaticOptimizations$Loader\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/io.micronaut.core.type.TypeInformationProvider\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/io.micronaut.http.HttpResponseFactory\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/java.lang.System$LoggerFinder\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/java.nio.channels.spi.SelectorProvider\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/java.nio.file.spi.FileSystemProvider\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/java.time.zone.ZoneRulesProvider\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/javax.xml.parsers.SAXParserFactory\\E"
+  }, {
+    "pattern":"\\QMETA-INF/services/org.slf4j.spi.SLF4JServiceProvider\\E"
+  }, {
+    "pattern":"\\Qapplication.json\\E"
+  }, {
+    "pattern":"\\Qapplication.properties\\E"
+  }, {
+    "pattern":"\\Qch/qos/logback/classic/logback-classic-version.properties\\E"
+  }, {
+    "pattern":"\\Qch/qos/logback/core/logback-core-version.properties\\E"
+  }, {
+    "pattern":"\\Qlogback-test.xml\\E"
+  }, {
+    "pattern":"\\Qlogback.xml\\E"
+  }, {
+    "pattern":"\\Qmicronaut-banner.txt\\E"
+  }, {
+    "pattern":"jdk.jfr:\\Qjdk/jfr/internal/types/metadata.bin\\E"
+  }]},
+  "bundles":[]
+}
