@@ -34,6 +34,7 @@ java {
     targetCompatibility = JavaVersion.toVersion("21")
 }
 
+
 graalvmNative {
     toolchainDetection = true
     binaries {
